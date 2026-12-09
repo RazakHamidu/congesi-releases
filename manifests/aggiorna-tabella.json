@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "tool": "aggiorna-tabella",
+  "version": "1.0.0",
+  "min_version": "0.0.0",
+  "url": "https://github.com/RazakHamidu/congesi-releases/releases/download/aggiorna-tabella-v1.0.0/aggiorna-tabella-Setup-1.0.0.exe",
+  "sha256": "f7e081f4075624e19e44ede19f1e7d0dfcc056c95f86026db9043f9c0118fabf",
+  "size": 23355008,
+  "notes": "Prima versione: sostituzione in blocco della tabella Dati aziendali.",
+  "published": "2026-12-09T14:41:58Z",
+  "signature": "i+HhBHbfAaOzQAyG27ZaCC0Z6cZQb5JSlcsfJaxGqY0Izg/lZEIywaoAztY0WE5KIxoJ/kZzamaHJY2QwzIFAQ=="
+}
