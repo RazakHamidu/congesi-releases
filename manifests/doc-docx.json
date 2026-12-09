@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "tool": "doc-docx",
+  "version": "1.0.0",
+  "min_version": "0.0.0",
+  "url": "https://github.com/RazakHamidu/congesi-releases/releases/download/doc-docx-v1.0.0/doc-docx-Setup-1.0.0.exe",
+  "sha256": "3ff06cd22363ac6d4b88a322c2959ff15d503aaf82552907bbdbfc43fe9f615c",
+  "size": 23927005,
+  "notes": "Prima versione: conversione in blocco di .doc, .rtf, .odt e .wps in .docx.",
+  "published": "2026-12-09T14:39:31Z",
+  "signature": "AH2o2mOeCykVAni5Jf3yBjRgrrQuFDCYChySl2VII3tkLGp+D8wbFBqvYvU7UlYuidmRIHztyDw7JvbEXsiLCw=="
+}
