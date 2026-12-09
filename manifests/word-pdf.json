@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "tool": "word-pdf",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "min_version": "0.0.0",
-  "url": "https://github.com/RazakHamidu/congesi-releases/releases/download/word-pdf-v1.0.0/word-pdf-Setup-1.0.0.exe",
-  "sha256": "04e4b41b35e25d5a6c134ebac29438bfa924de77cd583ba8d4075b1f43a0ca50",
-  "size": 26883525,
-  "notes": "Prima versione: conversione Word in PDF con protezione, ZIP e pacchetto DVR.",
-  "published": "2026-12-09T14:37:58Z",
-  "signature": "19HIOWNsJdk/KgrUTHOTD5oCWS2mnq23yVe3CC1SGWHfb98rfh7lg2slS8oUS3XDcB+DEQPYsvnMk6Ynfc2cCw=="
+  "url": "https://github.com/RazakHamidu/congesi-releases/releases/download/word-pdf-v1.0.1/word-pdf-Setup-1.0.1.exe",
+  "sha256": "bfc9a8f1bbf79afaad1b41a5aaca60f7812c32ec6115e2acbb0d1c2d520e2f83",
+  "size": 26884415,
+  "notes": "Collaudo dell'aggiornamento automatico: nessuna modifica funzionale.",
+  "published": "2026-12-09T14:48:56Z",
+  "signature": "DkLtQJeJo7SOTWhAMeM8D3+uVNOElzBrKn8pzdmGGYYvwdrdLnDu/GDbE6y9dKlLHlyzwTaKjsnNFF3nMbsBDg=="
 }
