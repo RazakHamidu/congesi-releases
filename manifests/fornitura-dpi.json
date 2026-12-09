@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "tool": "fornitura-dpi",
+  "version": "1.0.0",
+  "min_version": "0.0.0",
+  "url": "https://github.com/RazakHamidu/congesi-releases/releases/download/fornitura-dpi-v1.0.0/fornitura-dpi-Setup-1.0.0.exe",
+  "sha256": "41074bdd63420aeae3ea7662c70f164909caeda9a1b609fd992565315957719d",
+  "size": 23342075,
+  "notes": "Prima versione: dichiarazioni di consegna dei DPI.",
+  "published": "2026-12-09T14:43:11Z",
+  "signature": "jFmcawKts4ZUz+QKCb6M3hLIHNZu9vuC3cbdQWu5bpg/Mm+w9eqIL7DCacBVvkQ7sysjIeyTzW9j7q9MwkhVCw=="
+}
