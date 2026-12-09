@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "tool": "verbali-informazione",
+  "version": "1.0.0",
+  "min_version": "0.0.0",
+  "url": "https://github.com/RazakHamidu/congesi-releases/releases/download/verbali-informazione-v1.0.0/verbali-informazione-Setup-1.0.0.exe",
+  "sha256": "9b56acb3c9d00685b541b12477ad6121e2543323be854b57587a416dddedfcd5",
+  "size": 23334212,
+  "notes": "Prima versione: generazione dei verbali di informazione ai lavoratori.",
+  "published": "2026-12-09T14:42:35Z",
+  "signature": "5He26KQwoecLqq42dYe36518BxXt30oHxyMyavElxc26Axgaj+BNnBR9MJK4hk8qSkEaLt50TV0850qGNWCFAQ=="
+}
