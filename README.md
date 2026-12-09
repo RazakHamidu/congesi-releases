@@ -10,7 +10,7 @@ le novità in background e mostra una barra gialla quando una versione nuova è 
 
 | Strumento | A cosa serve | Scarica |
 |---|---|---|
-| **Word in PDF** | Converte documenti Word in PDF, con protezione, ZIP e «Pacchetto DVR» | [word-pdf-v1.0.0](../../releases/tag/word-pdf-v1.0.0) |
+| **Word in PDF** | Converte documenti Word in PDF, con protezione, ZIP e «Pacchetto DVR» | [word-pdf-v1.0.1](../../releases/tag/word-pdf-v1.0.1) |
 | **Da DOC a DOCX** | Converte in blocco `.doc`, `.rtf`, `.odt`, `.wps` in `.docx` | [doc-docx-v1.0.0](../../releases/tag/doc-docx-v1.0.0) |
 | **Alleggerisci PDF** | Riduce il peso dei PDF (le pagine diventano immagini: si perde testo selezionabile e firme) | [pdf-protetto-v1.0.0](../../releases/tag/pdf-protetto-v1.0.0) |
 | **Aggiorna DVR** | Aggiorna dati azienda, medico, date e firme nei DVR | [aggiorna-dvr-v1.0.0](../../releases/tag/aggiorna-dvr-v1.0.0) |
@@ -35,3 +35,5 @@ Ogni aggiornamento è descritto in `manifests/<strumento>.json`, firmato (Ed2551
 un file alterato o non firmato viene rifiutato dal programma.
 
 Per problemi o richieste rivolgersi al responsabile interno degli strumenti.
+
+Guida completa: [INSTALLAZIONE.md](INSTALLAZIONE.md).
