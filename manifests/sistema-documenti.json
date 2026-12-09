@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "tool": "sistema-documenti",
+  "version": "1.0.0",
+  "min_version": "0.0.0",
+  "url": "https://github.com/RazakHamidu/congesi-releases/releases/download/sistema-documenti-v1.0.0/sistema-documenti-Setup-1.0.0.exe",
+  "sha256": "25e71cfe3c3727cf70653c8a40a8ebd8f823cdb5c11cb38499e453025aa9dae1",
+  "size": 23966475,
+  "notes": "Prima versione: formattazione uniforme dei documenti Word.",
+  "published": "2026-12-09T14:43:53Z",
+  "signature": "HIO/7WZNRttK7xPxUujZ2fyMV2F1FNr7Osp2ocwTqFN1DthdBiuH35Pb2Ia2UAb3J57U95o0Lwmu/X8RiCDdBA=="
+}
